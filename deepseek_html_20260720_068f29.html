@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMART Goals Exercise – Nickel Smelter</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7fa;
+      color: #1e293b;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .container {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    h1 {
+      font-size: 1.8rem;
+      color: #0f3b5e;
+      text-align: center;
+      margin-bottom: 0.25rem;
+    }
+    .subtitle {
+      text-align: center;
+      color: #2c6e49;
+      font-weight: 600;
+      margin-bottom: 2rem;
+      font-size: 1rem;
+    }
+    label {
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 4px;
+      color: #1e3a5f;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 1.2rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #f8fafc;
+      transition: 0.2s;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+      background: white;
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+    }
+    .identity-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 600px) {
+      .identity-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin: 1.8rem 0 0.8rem;
+      color: #0c4a6e;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 0.3rem;
+    }
+    .problem-table, .smart-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 1.5rem;
+    }
+    .problem-table td, .smart-table td {
+      vertical-align: top;
+      padding: 10px;
+    }
+    .smart-table td:first-child {
+      font-weight: 700;
+      color: #075985;
+      width: 130px;
+    }
+    textarea {
+      min-height: 70px;
+      resize: vertical;
+    }
+    .btn-print {
+      background: #0f3b5e;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 1.5rem auto 0;
+      display: block;
+      transition: 0.2s;
+    }
+    .btn-print:hover {
+      background: #1e4a6b;
+    }
+    @media print {
+      body { background: white; padding: 0; }
+      .container { box-shadow: none; padding: 1rem; }
+      .btn-print { display: none; }
+      textarea, input { border: 1px solid #ccc; background: white; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>SMART GOALS EXERCISE</h1>
+  <div class="subtitle">Metode S·M·A·R·R·T – Spesifik untuk Nickel Smelter / Manufaktur</div>
+
+  <div class="identity-grid">
+    <div><label>Nama Lengkap</label><input type="text" placeholder="Tulis nama Anda"></div>
+    <div><label>Perusahaan</label><input type="text" placeholder="PT. Smelter Nikel ..."></div>
+    <div><label>Departemen / Bidang</label><input type="text" placeholder="Contoh: Operasi EF, HSE, Logistik"></div>
+  </div>
+
+  <h2>🧩 Langkah 1: Tentukan Masalah (Problem Identification)</h2>
+  <table class="problem-table">
+    <tr>
+      <td><label>Apa masalah utama?</label></td>
+      <td><textarea placeholder="Contoh: Recovery nikel di Electric Furnace hanya 90,2%, target 92%."></textarea></td>
+    </tr>
+    <tr>
+      <td><label>Mengapa penting diatasi?</label></td>
+      <td><textarea placeholder="Dampak: kerugian $150.000/bulan, kehilangan daya saing."></textarea></td>
+    </tr>
+  </table>
+
+  <h2>🎯 Langkah 2: Susun SMART Goals (S-M-A-R-R-T)</h2>
+  <table class="smart-table">
+    <tr><td><strong>S – Specific</strong></td><td><textarea placeholder="Apa yang ingin dicapai?"></textarea></td></tr>
+    <tr><td><strong>M – Measurable</strong></td><td><textarea placeholder="Indikator keberhasilan?"></textarea></td></tr>
+    <tr><td><strong>A – Assignable</strong></td><td><textarea placeholder="Siapa penanggung jawab?"></textarea></td></tr>
+    <tr><td><strong>R – Realistic</strong></td><td><textarea placeholder="Apakah realistis?"></textarea></td></tr>
+    <tr><td><strong>R – Relevant</strong></td><td><textarea placeholder="Mengapa relevan dengan bisnis?"></textarea></td></tr>
+    <tr><td><strong>T – Time-related</strong></td><td><textarea placeholder="Batas waktu?"></textarea></td></tr>
+  </table>
+
+  <h2>🧵 Langkah 3: Rumusan Tujuan (Goal Statement)</h2>
+  <label>Gabungkan menjadi satu pernyataan tujuan yang kuat:</label>
+  <textarea style="min-height:100px" placeholder="Tulis rumusan SMART Goal Anda di sini..."></textarea>
+
+  <button class="btn-print" onclick="window.print()">💾 Simpan sebagai PDF / Cetak</button>
+  <p style="text-align:center; margin-top:0.8rem; color:#64748b; font-size:0.8rem;">Klik tombol di atas, lalu pilih “Save as PDF” pada dialog print.</p>
+</div>
+</body>
+</html>
